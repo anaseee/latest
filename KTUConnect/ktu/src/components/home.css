@@ -1,0 +1,24 @@
+.hom{
+    background-color: rgb(207, 227, 221);
+}
+
+
+.image-cont{
+    position: relative;
+}
+.background{
+width: 100%;
+}
+.full-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+.cards {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

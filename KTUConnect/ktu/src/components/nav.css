@@ -1,0 +1,13 @@
+*{
+margin: 0%;
+}
+
+.nav-btn {
+  color: #FDF6EC !important;
+  border: 1px solid #FDF6EC;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-transform: none;
+  transition: all 0.3s ease;
+}
